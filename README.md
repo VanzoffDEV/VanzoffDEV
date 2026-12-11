@@ -2,13 +2,26 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=Abelardo%20Vanzoff&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=175&section=header&text=Abelardo%20Vanzoff&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
+
+<p><strong>Desenvolvedor Front-End / Full Stack Júnior</strong> · Estudante de ADS (UNINASSAU EAD) · Cofundador da <strong>Agência Vanzoff</strong> · Olinda / Recife - PE</p>
 
 <br/>
 
-<img height="170em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=VanzoffDEV&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"/>
+<a href="https://vanzoffdev.vercel.app/" target="_blank">
+<img src="https://img.shields.io/badge/Portf%C3%B3lio-vanzoffdev.vercel.app-2563eb?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://agenciavanzoff.com.br" target="_blank">
+<img src="https://img.shields.io/badge/Ag%C3%AAncia%20Vanzoff-agenciavanzoff.com.br-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/abelardo-vanzoff-9042b3196/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-Abelardo%20Vanzoff-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-<img height="170em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=VanzoffDEV&layout=compact&langs_count=7&theme=tokyonight&hide_border=true"/>
+<br/><br/>
+
+<img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=VanzoffDEV&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"/>
+<img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=VanzoffDEV&layout=compact&langs_count=7&theme=tokyonight&hide_border=true"/>
 
 <br/>
 
@@ -22,76 +35,51 @@
 
 ---
 
-# 🚀 Sobre Mim
+## 🎯 Sobre Mim
 
-Minha jornada na tecnologia começou em uma sala de aula de **robótica**, onde descobri o poder de transformar lógica em movimento.  
-Naquela época, atuei como **monitor da turma**, desenvolvendo habilidades de liderança e mentoria técnica.
+Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)** pela **UNINASSAU (EAD)** e atuo como **Líder de Soluções Digitais / Desenvolvedor** na **Agência Vanzoff**. Comecei na tecnologia em aulas de robótica (atuando como monitor de turma) e hoje foco na criação de interfaces web responsivas, aplicações full-stack e soluções digitais orientadas a resultado.
 
-Hoje, sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)** e fundador da **Agência Vanzoff**, focando em:
-
-- 🛠️ Desenvolvimento de soluções robustas e arquiteturas modernas.
-- 🌐 Criação de aplicações web performáticas com **React + TypeScript**.
-- 📈 Estratégias digitais voltadas para crescimento de negócios.
-- ⚡ Desenvolvimento Full Stack com foco em experiência e performance.
+- 💻 Construção de interfaces modernas e responsivas com **React**, **TypeScript**, **JavaScript**, **HTML5**, **CSS3** e **Tailwind CSS**.
+- ⚙️ Desenvolvimento de APIs e aplicações integradas com **Node.js**, **Express**, **Java** e **Spring Boot**.
+- 🚀 Entrega de projetos reais com **Git/GitHub**, deploy em nuvem e atenção à experiência do usuário e performance.
 
 ---
 
-# 🛠️ Tech Stack & Skills
-
-## 💻 Linguagens & Frameworks
+## 🛠️ Linguagens & Frameworks
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cpp,js,ts,react,java,spring,python,nodejs,html,css,tailwind,postgresql,git,github,vscode"/>
+<img src="https://skillicons.dev/icons?i=css,html,tailwind,ts,js,react,express,nodejs,java,spring,git,github,vscode"/>
 
 </div>
 
----
-
-# 📂 Projetos em Destaque
-
-## 🌐 Agência Vanzoff
-🔗 https://agenciavanzoff.com.br
-
-Plataforma Full Stack desenvolvida para gerenciamento de presença digital, blog, captação de leads e painel administrativo.
-
-### Stack utilizada:
-- React + TypeScript
-- Java Spring Boot
-- PostgreSQL
-- Cloudinary
-- Vercel + Render
+**Stack principal:** `CSS3` · `HTML5` · `Tailwind CSS` · `TypeScript` · `JavaScript` · `React` · `Express` · `Node.js` · `Java` · `Spring Boot` · `Git` · `GitHub` · `VS Code`
 
 ---
 
-## ❄️ Projeto Climatização
-🔗 https://agendamentos-ui.vercel.app
+## 📂 Projetos em Destaque
 
-Projeto interdisciplinar do curso ADS.
+### 1. Meu Portfólio (`LandingPage_VanzoffDev`)
+- **Repositório:** https://github.com/VanzoffDEV/LandingPage_VanzoffDev
+- **Deploy (Vercel):** https://vanzoffdev.vercel.app/
+- **Resumo:** Landing page e portfólio profissional desenvolvido com **React**, **TypeScript** e **Tailwind CSS**, com navegação responsiva, seções interativas e apresentação de projetos e stack técnica.
 
-### Responsabilidades:
-- Desenvolvimento Front-End
-- Estruturação de interface
-- Experiência do usuário
-- Responsividade
+### 2. Site da Agência Vanzoff (`Nosso-Site`)
+- **Repositório:** https://github.com/VanzoffDEV/Nosso-Site
+- **Site Online:** https://agenciavanzoff.com.br
+- **Resumo:** Aplicação web desenvolvida para a **Agência Vanzoff**, unindo interface responsiva, foco em conversão e arquitetura full-stack com **React**, **TypeScript**, **Node.js/Express** e **Java/Spring Boot**.
 
----
+### 3. Projeto Acadêmico da Faculdade (`Projeto-IEBS`)
+- **Repositório:** https://github.com/VanzoffDEV/Projeto-IEBS--ineter-faculdade-
+- **Resumo:** Projeto acadêmico desenvolvido no curso de **ADS**, aplicando estruturação de software, organização de código e regras de negócio do domínio proposto.
 
-## 💼 Meu Portfólio Oficial
-🔗 https://vanzoffdev.github.io/My-Portfolio/
-
-Portfólio profissional apresentando projetos, habilidades e experiências.
-
----
-
-## ⚡ Lógica em C++
-🔗 https://github.com/VanzoffDEV/My-Projects-in-C-
-
-Coleção de algoritmos, desafios e estudos focados em lógica de programação e performance.
+### 4. Projeto Acadêmico de Agendamento / Climatização (Vercel)
+- **Deploy (Vercel):** https://agendamentos-ui.vercel.app
+- **Resumo:** Aplicação web front-end desenvolvida no contexto acadêmico de **ADS**, com foco em interface responsiva, organização de telas e fluxo de agendamento para o usuário.
 
 ---
 
-# 📈 GitHub Activity
+## 📈 Atividade no GitHub
 
 <div align="center">
 
@@ -101,30 +89,28 @@ Coleção de algoritmos, desafios e estudos focados em lógica de programação 
 
 ---
 
-# 📫 Vamos nos conectar?
+## 📫 Contato
 
 <div align="center">
 
-<a href="https://linkedin.com/in/abelardo-vanzoff-9042b3196/" target="_blank">
+<a href="https://www.linkedin.com/in/abelardo-vanzoff-9042b3196/" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-
-<a href="https://wa.me/5581983029897?text=Olá!%20Vim%20pelo%20seu%20GitHub." target="_blank">
+<a href="https://wa.me/5581983029897?text=Ol%C3%A1%20Abelardo!%20Vi%20seu%20perfil%20no%20GitHub." target="_blank">
 <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
 </a>
-
 <a href="mailto:vanzoff.ads@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 </div>
 
----
+<br/>
 
 <div align="center">
 
-### ⚡ "O código é o meio, a solução é o fim."
+<sub>Feito com foco em código limpo, aprendizado contínuo e entregas práticas.</sub>
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=115&section=footer"/>
