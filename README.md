@@ -71,7 +71,7 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)** pela **UNINASS
 
 ### 3. Projeto Acadêmico da Faculdade (`Projeto-IEBS`)
 - **Repositório:** https://github.com/VanzoffDEV/Projeto-IEBS--ineter-faculdade-
-- - **Site Online:** https://portal-iebs.vercel.app/
+- **Site Online:** https://portal-iebs.vercel.app/
 - **Resumo:** Projeto acadêmico desenvolvido no curso de **ADS**, aplicando estruturação de software, organização de código e regras de negócio do domínio proposto.
 
 ### 4. Projeto Acadêmico de Agendamento / Climatização (Vercel)
