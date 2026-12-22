@@ -28,11 +28,11 @@ Olinda / Recife - PE, Brasil
 
 ## 👨‍💻 Sobre mim
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)** pela UNINASSAU e desenvolvedor Full Stack, com experiência prática na construção de aplicações web e soluções para necessidades reais.
+Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)** pela UNINASSAU e desenvolvedor Full Stack em início de carreira, com experiência prática na construção de aplicações web e soluções para necessidades reais.
 
 Minha jornada na tecnologia começou na robótica, onde tive meu primeiro contato com programação e a oportunidade de atuar como monitor, auxiliando outros estudantes.
 
-Atualmente, como cofundador da **Agência Vanzoff**, aplico meus conhecimentos em projetos que envolvem interfaces responsivas, APIs REST, autenticação, bancos de dados e publicação de aplicações em nuvem.
+Ao longo da minha formação, venho desenvolvendo projetos acadêmicos e aplicações para empresas e instituições, aplicando meus conhecimentos em interfaces responsivas, APIs REST, autenticação, bancos de dados e publicação de aplicações em nuvem.
 
 Busco minha primeira oportunidade formal como desenvolvedor, onde possa contribuir com a equipe, aprimorar minhas habilidades e crescer profissionalmente.
 
@@ -41,8 +41,7 @@ Busco minha primeira oportunidade formal como desenvolvedor, onde possa contribu
 - Modelagem e persistência de dados.
 - Versionamento de código e publicação de aplicações.
 - Aprendizado contínuo e resolução de problemas.
-
----
+  
 
 ## 🛠️ Stack tecnológica
 
