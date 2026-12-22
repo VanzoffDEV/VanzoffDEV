@@ -104,13 +104,34 @@ Plataforma institucional Full Stack desenvolvida para centralizar os serviços, 
 
 ---
 
-### 📅 Mais Climatização
 
-Sistema de gerenciamento de agendamentos desenvolvido como projeto de extensão universitária, com o objetivo de auxiliar na organização dos serviços de uma empresa de climatização.
+### ❄️ Mais Climatização
 
-**Tecnologias:** React, Vite, Axios, Java, Spring Boot, Spring Security, PostgreSQL e Docker.
+Interface web de um sistema de gerenciamento de agendamentos, desenvolvido como projeto de extensão universitária, com o objetivo de auxiliar na organização dos serviços de uma empresa de climatização.
 
-[🌐 Demonstração](https://agendamentos-ui.vercel.app/)
+**Minha contribuição:** Desenvolvimento Front-end, construção de interfaces responsivas e integração com uma API REST desenvolvida pela equipe responsável pelo Back-end.
+
+**Principais funcionalidades:**
+
+- Interface para agendamento de serviços.
+- Seleção de datas e horários.
+- Dashboard de solicitações.
+- Histórico e acompanhamento de serviços.
+- Alternância entre tema claro e escuro.
+- Integração com API REST.
+
+**Tecnologias:** React, JavaScript, Vite, Mantine UI, Axios, React Router e Tabler Icons.
+
+**Resultados técnicos — Lighthouse Mobile:**
+
+- Desempenho: 100/100.
+- Acessibilidade: 96/100.
+- Boas práticas: 100/100.
+- SEO: 91/100.
+
+[🌐 Demonstração](https://agendamentos-ui.vercel.app/) |
+[📂 Código-fonte](https://github.com/VanzoffDEV/front-end-inter-faculdade-ads) |
+[📊 Relatório de desempenho](https://pagespeed.web.dev/analysis/https-agendamentos-ui-vercel-app/d9wssgrgejuq7vtkia5i3m?form_factor=mobile)
 
 ---
 
